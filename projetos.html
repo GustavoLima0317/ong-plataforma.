@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conheça nossos projetos sociais, indicadores de impacto e como doar ou ser voluntário(a)." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <title>Projetos • Plataforma ONG</title>
+  <link rel="preload" href="css/styles.css" as="style" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="canonical" href="https://exemplo.org/projetos.html" />
+  <meta property="og:title" content="Projetos • Plataforma ONG" />
+  <meta property="og:description" content="Conheça nossos projetos sociais, indicadores de impacto e como doar ou ser voluntário(a)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/placeholder-hero.jpg" />
+</head>
+<body>
+  <a href="#conteudo" class="sr-only">Pular para o conteúdo</a>
+  <header role="banner">
+    <div class="container navbar" aria-label="Barra de navegação principal">
+      <a href="index.html" class="logo" aria-label="Página inicial">
+        <img src="img/logo-ong.png" alt="Logotipo da ONG" />
+        <span>Plataforma ONG</span>
+      </a>
+      <nav role="navigation" aria-label="Principal">
+        <ul class="navlinks" role="list">
+          <li><a href="index.html" >Início</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="cadastro.html" >Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container" role="main">
+    <header>
+      <h1>Projetos Sociais</h1>
+      <p class="lead">Explore iniciativas em andamento, metas e resultados. Apoie com doações ou inscreva-se como voluntário(a).</p>
+    </header>
+
+    <section aria-labelledby="oportunidades">
+      <h2 id="oportunidades">Oportunidades de voluntariado</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <img src="img/placeholder-1.jpg" alt="Oficina educativa" />
+          <div class="content">
+            <h3>Oficinas de Reforço Escolar <span class="tag">Educação</span></h3>
+            <p>Atividades semanais com turmas do 6º ao 9º ano. Precisamos de 8 voluntários/as.</p>
+            <p><strong>Quando:</strong> Sábados — 9h às 12h</p>
+            <p><a href="cadastro.html">Quero me inscrever</a></p>
+          </div>
+        </article>
+        <article class="card" role="listitem">
+          <img src="img/placeholder-2.jpg" alt="Mutirão alimentar" />
+          <div class="content">
+            <h3>Cesta Solidária <span class="tag">Segurança Alimentar</span></h3>
+            <p>Campanha mensal para famílias em situação de vulnerabilidade. Meta: 300 cestas.</p>
+            <p><strong>Como ajudar:</strong> Doação em dinheiro ou alimentos.</p>
+            <p><a href="#">Doar agora</a></p>
+          </div>
+        </article>
+        <article class="card" role="listitem">
+          <img src="img/placeholder-hero.jpg" alt="Consulta comunitária" />
+          <div class="content">
+            <h3>Saúde no Bairro <span class="tag">Saúde</span></h3>
+            <p>Ações itinerantes de orientação e triagem básica.</p>
+            <p><a href="cadastro.html">Participar como voluntário(a)</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="doacoes">
+      <h2 id="doacoes">Doações e transparência</h2>
+      <p>As doações são direcionadas integralmente aos projetos. Acompanhe metas e prestação de contas em relatórios trimestrais.</p>
+      <ul>
+        <li><a href="#">Relatório de Transparência — 2025 T2 (PDF)</a></li>
+        <li><a href="#">Relatório de Impacto — Educação (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© <span id="ano"></span> Plataforma ONG — Transparência, Impacto e Engajamento.</p>
+      <p class="help">Contato: contato@exemplo.org • (11) 0000-0000</p>
+    </div>
+    <script>
+      document.getElementById('ano').textContent = new Date().getFullYear();
+    </script>
+    <script src="js/masks.js" defer></script>
+  </footer>
+</body>
+</html>
